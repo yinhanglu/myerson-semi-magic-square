@@ -1,0 +1,8 @@
+/.lake/
+/verification-local/
+__pycache__/
+.DS_Store
+*.olean
+*.ilean
+*.ndjson
+/order-four-local.json
